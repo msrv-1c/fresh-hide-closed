@@ -54,13 +54,38 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ГСКЗакр_ОсновнаяРоль</xr:Item>
 			</DefaultRoles>
 			<Vendor>Gitsell</Vendor>
-			<Version>0.1.0.0</Version>
+			<Version>0.1.1.0</Version>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
-			<BriefInformation />
-			<DetailedInformation />
-			<Copyright />
-			<VendorInformationAddress />
-			<ConfigurationInformationAddress />
+			<BriefInformation>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скрывает закрытые банковские счета в списке и форме выбора.</v8:content>
+				</v8:item>
+			</BriefInformation>
+			<DetailedInformation>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расширение по умолчанию скрывает закрытые банковские счета в списке и форме выбора банковских счетов. Это уменьшает количество устаревших счетов в рабочих формах и ускоряет выбор действующего счета. При необходимости пользователь может открыть меню «Еще» и включить показ закрытых счетов без изменения данных справочника.</v8:content>
+				</v8:item>
+			</DetailedInformation>
+			<Copyright>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>© 2026 Gitsell</v8:content>
+				</v8:item>
+			</Copyright>
+			<VendorInformationAddress>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>https://gitsell.ru/1c</v8:content>
+				</v8:item>
+			</VendorInformationAddress>
+			<ConfigurationInformationAddress>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>https://github.com/msrv-1c/fresh-hide-closed</v8:content>
+				</v8:item>
+			</ConfigurationInformationAddress>
 			<InterfaceCompatibilityMode>TaxiEnableVersion8_2</InterfaceCompatibilityMode>
 		</Properties>
 		<ChildObjects>

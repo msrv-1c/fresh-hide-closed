@@ -1,14 +1,14 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
 	<ConfigVersions>
-		<Metadata name="Catalog.БанковскиеСчета" id="b6757559-1b91-4268-ab27-321a5fbaaa32" configVersion="7030e37e7812dcb38bb0a7f581dc64ef3629bece"/>
+		<Metadata name="Catalog.БанковскиеСчета" id="b6757559-1b91-4268-ab27-321a5fbaaa32" configVersion="1f680bc4bed1a71018bc325e98f76850569d80e8"/>
+		<Metadata name="Catalog.БанковскиеСчета.Form.ФормаВыбора" id="f8b1a72d-316a-4f2c-8e88-d2ea54c4b03e" configVersion="e5c1e34832df94c0968e0506f63ca7dec3f50910"/>
+		<Metadata name="Catalog.БанковскиеСчета.Form.ФормаВыбора.Form" id="f8b1a72d-316a-4f2c-8e88-d2ea54c4b03e.0" configVersion="f80f46180825a911498c71be2deea021248d77e2"/>
 		<Metadata name="Catalog.БанковскиеСчета.Form.ФормаСписка" id="ace8dd2a-cea4-45b6-83e7-2a01c756a230" configVersion="6cc12b12cdd5e14caa643102a50e8feeb12f5d70"/>
-		<Metadata name="Catalog.БанковскиеСчета.Form.ФормаСписка.Form" id="ace8dd2a-cea4-45b6-83e7-2a01c756a230.0" configVersion="ce14e0b7c1f424ef4b3f2f6f2aaf7569ceb857ae"/>
-		<Metadata name="Catalog.БанковскиеСчета.Form.ФормаВыбора" id="f8b1a72d-316a-4f2c-8e88-d2ea54c4b03e" configVersion="6cc12b12cdd5e14caa643102a50e8feeb12f5d70"/>
-		<Metadata name="Catalog.БанковскиеСчета.Form.ФормаВыбора.Form" id="f8b1a72d-316a-4f2c-8e88-d2ea54c4b03e.0" configVersion="ce14e0b7c1f424ef4b3f2f6f2aaf7569ceb857ae"/>
+		<Metadata name="Catalog.БанковскиеСчета.Form.ФормаСписка.Form" id="ace8dd2a-cea4-45b6-83e7-2a01c756a230.0" configVersion="f80f46180825a911498c71be2deea021248d77e2"/>
 		<Metadata name="CommonModule.ГСКЗакр_ОбщегоНазначения" id="99dba136-2e01-4eed-b5c7-22934b42212a" configVersion="ea889ab789f9959ec655c80f2d11cd23c581db5f"/>
-		<Metadata name="CommonModule.ГСКЗакр_ОбщегоНазначения.Module" id="99dba136-2e01-4eed-b5c7-22934b42212a.0" configVersion="bbecd7ac2ac765bfd1b868d6e5c1ad8dc6ae7d89"/>
-		<Metadata name="Configuration.ГСК_СкрытьЗакрытые" id="436596b3-80ae-422a-84cc-49771ba96923" configVersion="5287593cd6627e0dfa1e0a39af3f500c711b8d0c"/>
+		<Metadata name="CommonModule.ГСКЗакр_ОбщегоНазначения.Module" id="99dba136-2e01-4eed-b5c7-22934b42212a.0" configVersion="91d9d39534be081ad702f2323ab58a00847aa4a2"/>
+		<Metadata name="Configuration.ГСК_СкрытьЗакрытые" id="436596b3-80ae-422a-84cc-49771ba96923" configVersion="855d327884abb956a3487080feb436e704f983b0"/>
 		<Metadata name="Language.Русский" id="a55a6704-8b68-40a4-a622-c9850d3fe7e7" configVersion="78051caaa18834d5a6d9c8c7b7d1027533da59a9"/>
 		<Metadata name="Role.ГСКЗакр_ОсновнаяРоль" id="29c72477-70f2-4ba3-922b-c423c4ac2e14" configVersion="2e62a91a3d34a894be3621ee7c93b8b74ae5d68a"/>
 	</ConfigVersions>
